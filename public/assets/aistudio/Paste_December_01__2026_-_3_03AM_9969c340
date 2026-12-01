@@ -1,0 +1,851 @@
+# SEEK — HIGH-FIDELITY MOTION RECREATION
+## Reference Website: https://6g-studio.com/
+### Objective: Reproduce the Motion Language, Interaction Behavior, Scroll Experience, and Animation Choreography of 6G Studio Inside SEEK.
+
+---
+
+# MASTER INSTRUCTION — READ BEFORE IMPLEMENTATION
+
+I want you to transform the existing SEEK website into an immersive motion-driven digital experience that reproduces the motion language of:
+
+**https://6g-studio.com/**
+
+This is a HIGH-FIDELITY MOTION RECREATION task.
+
+Do not interpret the reference loosely. Do not create a generic modern website with a few floating cards, fade-in animations, and parallax effects.
+
+I want you to study the reference website carefully and reproduce its actual motion characteristics as closely as technically possible.
+
+The goal is to recreate the feeling of navigating 6G Studio:
+- The way the website introduces itself.
+- The way the visual composition moves.
+- The way content responds to scrolling.
+- The way elements enter and leave the viewport.
+- The way visual elements transition between states.
+- The way the page creates a continuous visual experience.
+- The way the pointer interacts with the interface.
+- The timing, pacing, easing, and choreography of animations.
+- The relationship between typography, imagery, and motion.
+- The overall immersive and experimental character.
+
+Do not settle for superficial visual similarities.
+
+The motion experience must be treated as the primary design requirement.
+
+However, SEEK's original identity, content, data, and functionality must remain intact.
+
+**Reference motion: 6G Studio. Actual product: SEEK.**
+
+---
+
+# PART 1 — REFERENCE WEBSITE ANALYSIS
+
+Before writing or modifying code, inspect the reference website:
+
+https://6g-studio.com/
+
+Do not begin by guessing what its animations look like.
+
+First, explore the website as an actual visitor.
+
+Study the following interactions:
+
+### A. Initial loading experience
+Observe:
+- What appears first when the website opens.
+- Whether elements are initially hidden.
+- How the main composition is introduced.
+- How typography enters the viewport.
+- How visual elements reveal themselves.
+- Whether the page uses a loading transition.
+- How the first screen establishes its visual hierarchy.
+- How the opening animation transitions into the interactive page.
+
+Reproduce the observed entrance behavior as closely as possible.
+
+### B. Navigation behavior
+Inspect:
+- Navigation placement.
+- Navigation appearance.
+- Pointer response.
+- Hover states.
+- Active states.
+- Navigation transitions.
+- How the menu behaves when moving between sections.
+- How navigation interacts with the scroll experience.
+
+Translate the behavior into SEEK's existing navigation without changing its destinations.
+
+### C. Scroll behavior
+This is the highest-priority analysis.
+
+Scroll through the entire reference website slowly and repeatedly.
+
+Inspect:
+- Whether the page uses smooth scrolling.
+- Whether visual objects move independently of the page.
+- Whether images have different scroll speeds.
+- Whether sections are pinned.
+- Whether elements enter from outside the viewport.
+- Whether images scale or change position.
+- Whether typography moves with the visual composition.
+- Whether one visual scene transitions into another.
+- Whether objects overlap during transitions.
+- Whether the scroll reveals a continuous visual composition.
+- How the final sections and footer appear.
+
+Do not assume every animation is a simple fade-in.
+
+Recreate the actual behavior you observe.
+
+### D. Hover and pointer behavior
+Test the visible interactive elements.
+
+Observe:
+- Cursor changes.
+- Hover feedback.
+- Image movement.
+- Element displacement.
+- Scale changes.
+- Magnetic interactions.
+- Pointer-following behavior.
+- Transition duration.
+- Return-to-original-position behavior.
+
+Implement corresponding interactions in SEEK where appropriate.
+
+### E. Visual pacing
+Pay attention to:
+- Animation duration.
+- Delay between elements.
+- Acceleration.
+- Deceleration.
+- Easing curves.
+- Overlapping animations.
+- Pauses between visual sequences.
+- The relationship between scrolling speed and animation speed.
+
+The objective is not merely to animate everything. It is to reproduce the same intentional motion rhythm.
+
+If a reference interaction cannot be inspected directly, do not invent an exact implementation and claim it is identical. Use the closest observable behavior and validate it visually.
+
+---
+
+# PART 2 — NON-NEGOTIABLE SEEK PRESERVATION
+
+This is an existing functional website.
+
+Do not rebuild SEEK from scratch.
+
+Do not replace the existing application with a portfolio website.
+
+Do not turn SEEK into a creative agency website.
+
+Preserve every existing page, component, route, feature, calculation, data structure, and interaction.
+
+The following functionality must remain 100% operational:
+
+1. Campaign planning.
+2. Pre-campaign data input.
+3. Campaign objectives.
+4. Target audience configuration.
+5. KPI configuration.
+6. Campaign period.
+7. Budget input.
+8. Input validation.
+9. Post-campaign data input.
+10. Actual campaign performance.
+11. Planned versus actual comparison.
+12. Effectiveness calculations.
+13. Effective / Not Effective classification.
+14. Evaluation explanation.
+15. Automatic recommendations.
+16. Final evaluation report.
+17. Existing report export and printing functionality.
+18. All existing buttons, navigation, forms, and interactive elements.
+
+STRICT RULES:
+
+- Do not modify the evaluation formulas.
+- Do not modify calculation logic.
+- Do not change validation requirements.
+- Do not change existing field names unless technically necessary and fully backward-compatible.
+- Do not remove any existing information.
+- Do not replace real content with dummy content.
+- Do not break existing state management.
+- Do not change existing database or storage behavior.
+- Do not change URLs or routing.
+- Do not create decorative replacements for working components.
+
+All motion must be layered onto the existing functional components.
+
+If a motion effect conflicts with functionality, functionality always wins.
+
+---
+
+# PART 3 — RECREATE THE 6G STUDIO MOTION LANGUAGE
+
+The following motion characteristics must be implemented as one coordinated motion system.
+
+## 3.1 Cinematic entrance sequence
+
+The opening screen must feel like entering an immersive creative digital environment.
+
+Do not immediately display every element at once.
+
+Create a choreographed entrance sequence.
+
+Suggested sequence:
+
+**Stage 1 — Initial state**
+- The main visual composition begins in a controlled initial state.
+- Supporting visual elements are positioned outside their final positions.
+- Headline elements are prepared for reveal.
+- Background elements are already composed but visually restrained.
+
+**Stage 2 — Main composition**
+- Main headline enters through a smooth reveal.
+- Use masked text movement where appropriate.
+- Supporting copy appears after the headline begins.
+- Main visual objects enter through controlled movement and scaling.
+
+**Stage 3 — Secondary composition**
+- Supporting visual elements enter in a staggered sequence.
+- Individual elements have slightly different movement characteristics.
+- Avoid making all elements appear simultaneously.
+- Preserve the visual hierarchy.
+
+**Stage 4 — Interaction-ready state**
+- The opening composition settles into its final state.
+- Continuous ambient animation begins only where appropriate.
+- Cursor interactions become active.
+- Scroll interaction becomes fully synchronized.
+
+The sequence must feel deliberate, refined, and cinematic.
+
+Avoid elastic cartoon effects, excessive bounce, and generic template animations.
+
+## 3.2 Kinetic typography
+
+Reproduce the reference's visual relationship between large typography and moving visual content.
+
+Apply kinetic typography to existing SEEK headings.
+
+Required behaviors:
+- Text reveal through clipping masks.
+- Line-by-line entrance.
+- Staggered word reveal.
+- Subtle vertical or horizontal displacement.
+- Controlled opacity transitions.
+- Smooth text exit when scrolling into the next section.
+
+Use SplitType or an equivalent text-splitting solution when useful.
+
+Do not animate individual letters unnecessarily.
+
+Prioritize complete words and lines to maintain readability.
+
+### Typography movement
+
+When a heading enters the viewport:
+1. Its clipping container reveals the text.
+2. The text moves from a slightly displaced position to its final position.
+3. Opacity transitions from low to full.
+4. Supporting copy enters with a slight delay.
+
+When the heading leaves:
+- It may move out of the composition.
+- It may fade or become partially masked.
+- It should transition according to the scroll progress.
+
+Do not force the same animation onto every heading. Create variations that follow the same motion language.
+
+## 3.3 Spatial image and object movement
+
+Recreate the feeling that visual objects occupy different spatial layers.
+
+Use:
+- Different movement speeds.
+- Different starting positions.
+- Scale transitions.
+- Rotation where appropriate.
+- Layered depth.
+- Perspective.
+- Controlled overlap.
+- Foreground and background separation.
+
+The important requirement is that objects should not all behave like ordinary HTML cards.
+
+Their movement must feel coordinated as part of one composition.
+
+For SEEK, use meaningful objects such as:
+- Campaign report previews.
+- KPI visualization panels.
+- Campaign planning interface previews.
+- Actual versus target comparison panels.
+- Evaluation result panels.
+- Recommendation previews.
+
+All previews must reflect actual SEEK content or existing data.
+
+Do not generate fake campaign metrics.
+
+## 3.4 Scroll-driven visual choreography
+
+Scrolling must control the visual experience.
+
+Use scroll position to control the movement and transformation of selected elements.
+
+Implement:
+- Scroll-linked position changes.
+- Scroll-linked scale changes.
+- Scroll-linked rotation.
+- Scroll-linked opacity.
+- Scroll-linked clipping and reveal.
+- Layered parallax.
+- Pinned compositions where justified.
+- Smooth transitions between visual scenes.
+
+Animations must reverse naturally when the user scrolls upward.
+
+Do not create one-way animations that become broken when users scroll backward.
+
+Use scrubbed timelines for animations that should be directly controlled by scroll position.
+
+The experience must remain predictable and usable.
+
+---
+
+# PART 4 — SEEK PAGE-BY-PAGE MOTION BLUEPRINT
+
+Translate the motion language of 6G Studio into the actual SEEK structure.
+
+Do not create unrelated pages.
+
+## SCENE 01 — SEEK INTRODUCTION
+
+Purpose: Introduce SEEK through an immersive opening composition.
+
+### Composition
+- Use the existing SEEK headline.
+- Keep the existing website copy.
+- Place supporting visual objects around the main headline.
+- Create visual depth through different layers.
+- Use existing SEEK visual assets where available.
+- Keep the composition uncluttered.
+
+### Entrance motion
+- Main headline reveals through a mask.
+- Supporting text follows.
+- Primary CTA enters with controlled movement.
+- Supporting visual panels enter sequentially.
+- The composition settles into an interactive state.
+
+### Scroll transition
+As the visitor begins scrolling:
+- The main headline moves out of focus.
+- Supporting objects change position.
+- The primary campaign evaluation visual becomes more prominent.
+- The next section gradually enters the composition.
+
+The transition must feel continuous.
+
+## SCENE 02 — CAMPAIGN PLANNING
+
+Purpose: Communicate the pre-campaign planning stage.
+
+Use the existing campaign planning information and functional form.
+
+### Motion
+- The planning visual enters the main focus area.
+- Supporting elements move into secondary positions.
+- The planning section heading reveals progressively.
+- Existing form sections appear in a controlled sequence.
+- The progress indicator responds to actual form completion.
+
+### Interaction
+- Input fields receive subtle focus transitions.
+- Validation feedback appears smoothly.
+- Completed fields receive subtle visual confirmation.
+- Section transitions remain responsive.
+
+The form must remain fully interactive during and after animations.
+
+## SCENE 03 — CAMPAIGN RESULTS
+
+Purpose: Present the actual campaign results.
+
+### Scroll composition
+- The planning composition transitions out.
+- The post-campaign results composition enters.
+- The result panel moves toward the visual center.
+- Supporting data elements enter from different directions.
+- The composition establishes a clear visual hierarchy.
+
+### Motion
+- KPI numbers animate to their actual values.
+- Chart elements reveal progressively.
+- Progress indicators animate according to actual results.
+- Data comparison panels transition into view.
+
+Do not invent data to make the animation more impressive.
+
+## SCENE 04 — PLANNED VS ACTUAL COMPARISON
+
+Purpose: Make the comparison visually understandable.
+
+This scene should have a strong visual transition.
+
+### Composition
+Show the existing planned campaign data and actual campaign data as two connected visual panels.
+
+### Motion sequence
+1. Planned campaign panel enters.
+2. Actual campaign panel enters.
+3. Both panels move into an aligned composition.
+4. Comparison indicators appear between them.
+5. Chart elements progressively reveal the difference.
+6. The final comparison settles into a stable layout.
+
+The comparison must be based entirely on existing data.
+
+Do not change the actual comparison logic.
+
+## SCENE 05 — EFFECTIVENESS EVALUATION
+
+Purpose: Make the evaluation result the main visual focus.
+
+### Motion
+- Comparison elements transition into the evaluation composition.
+- Supporting data panels move into secondary positions.
+- The evaluation indicator enters the center.
+- The classification appears with a controlled reveal.
+- Supporting explanation appears afterward.
+
+Use the actual Effective / Not Effective classification.
+
+Do not add artificial success animations or celebratory effects that could misrepresent a negative result.
+
+## SCENE 06 — RECOMMENDATIONS
+
+Purpose: Turn the evaluation findings into actionable recommendations.
+
+### Motion
+- Recommendation panels enter progressively.
+- Each panel receives a slightly different entrance timing.
+- Supporting explanations reveal after the primary recommendation.
+- Important information receives subtle emphasis.
+
+Keep the original recommendations and their logic unchanged.
+
+## SCENE 07 — FINAL REPORT
+
+Purpose: Bring the entire evaluation journey together.
+
+### Composition
+The final report should become the main visual object.
+
+Use the existing report structure.
+
+### Motion sequence
+1. The evaluation composition transitions out.
+2. A report preview enters.
+3. The document moves toward the center.
+4. Existing charts and summary metrics reveal progressively.
+5. The document settles into a stable readable layout.
+6. Existing print and export controls remain accessible.
+
+Do not turn the report into a decorative 3D mockup that cannot be used.
+
+The actual report must remain functional.
+
+---
+
+# PART 5 — POINTER AND HOVER INTERACTIONS
+
+Recreate the reference's interactive character as closely as the observed behavior allows.
+
+### Desktop pointer behavior
+
+Where appropriate:
+- Introduce subtle pointer-responsive movement.
+- Use gentle magnetic behavior on selected interactive elements.
+- Allow visual objects to react to pointer proximity.
+- Add controlled image or panel displacement.
+- Use refined hover transitions.
+- Return elements smoothly to their original positions.
+
+### Interactive buttons
+
+Buttons should:
+- Respond immediately to pointer hover.
+- Have subtle movement or scale changes.
+- Transition smoothly into active states.
+- Preserve their original click behavior.
+
+### Cards and visual panels
+
+When hovering:
+- The card may move slightly toward the pointer.
+- Perspective may change subtly.
+- Scale may increase slightly.
+- The visual layer may become more prominent.
+- Supporting decorative elements may respond.
+
+Keep the movement restrained enough that information remains readable.
+
+### Cursor
+
+If the reference uses a custom cursor or cursor-following element, reproduce the behavior where it can be observed.
+
+Do not invent a custom cursor solely for decoration.
+
+If implemented:
+- Maintain normal accessibility.
+- Never hide essential cursor functionality.
+- Disable or simplify it on touch devices.
+- Ensure the cursor never blocks clicks.
+
+---
+
+# PART 6 — TRANSITION ENGINE
+
+The entire website must use a coordinated transition system.
+
+Avoid isolated animations that feel unrelated.
+
+### Transition characteristics
+
+Use:
+- Smooth acceleration and deceleration.
+- Carefully layered timing.
+- Overlapping animations.
+- Controlled stagger.
+- Consistent visual rhythm.
+- Natural movement between initial and final states.
+
+Use GSAP timelines to coordinate multiple elements.
+
+Use appropriate easing curves instead of applying one default easing to everything.
+
+Suggested starting references:
+- `power2.out` for restrained entrances.
+- `power3.out` for larger transitions.
+- `power2.inOut` for balanced transformations.
+- `none` or linear interpolation for directly scroll-scrubbed properties.
+
+Tune the final easing by comparing the actual reference behavior.
+
+### Important rule
+
+Do not use excessive:
+- Bounce.
+- Elastic easing.
+- Random rotations.
+- Uncontrolled parallax.
+- Continuous zoom.
+- Flashing effects.
+- Abrupt opacity changes.
+
+Motion must feel designed, not randomly generated.
+
+---
+
+# PART 7 — TECHNICAL MOTION IMPLEMENTATION
+
+Inspect the existing technology stack before implementation.
+
+Use the following tools where they are compatible with the project.
+
+### GSAP
+
+Use GSAP as the primary choreography engine.
+
+Implement:
+- GSAP timelines.
+- ScrollTrigger.
+- Staggered animations.
+- Scroll-scrubbed timelines.
+- Pinning for selected sections.
+- Scroll-linked transformations.
+- Context-based cleanup.
+
+### Smooth scrolling
+
+Inspect the reference's actual scrolling behavior before choosing the implementation.
+
+If smooth scrolling is appropriate, use Lenis or a compatible solution.
+
+Requirements:
+- Synchronize smooth scrolling with GSAP.
+- Preserve natural scrolling behavior.
+- Do not hijack scrolling unnecessarily.
+- Keep anchor navigation functional.
+- Support browser back and forward navigation.
+- Avoid conflicts with form controls and touch gestures.
+
+### Three.js / WebGL
+
+Use Three.js or React Three Fiber only if the reference's observed visual behavior and SEEK's design benefit from actual 3D rendering.
+
+Do not automatically create a full-screen 3D canvas.
+
+Use actual 3D for:
+- Spatial visual compositions.
+- Depth-based objects.
+- Camera movement.
+- Complex perspective scenes.
+
+Use regular DOM elements for:
+- Forms.
+- Tables.
+- Text.
+- Navigation.
+- Reports.
+- Data entry.
+- Accessible controls.
+
+Do not sacrifice accessibility or performance for WebGL.
+
+### Runtime inspection
+
+Before implementing, inspect the reference website's publicly observable runtime behavior where technically possible.
+
+Do not assume a specific library is used merely because its effects resemble GSAP or Three.js.
+
+Choose the implementation based on observed behavior and compatibility with SEEK.
+
+---
+
+# PART 8 — TIMING AND MOTION QUALITY
+
+The following values are initial tuning parameters, not claims about the reference's exact source settings.
+
+Use them as a starting point and adjust after visual comparison.
+
+| Motion | Starting duration |
+|---|---:|
+| Small UI transition | 180–300ms |
+| Text reveal | 600–1000ms |
+| Large object entrance | 800–1400ms |
+| Section transition | 900–1600ms |
+| Hover interaction | 200–400ms |
+| Floating ambient motion | 5–10 seconds |
+| Stagger interval | 70–160ms |
+
+Use longer timelines only when the visual composition requires them.
+
+Do not make every animation slow.
+
+The final experience must remain responsive to user input.
+
+---
+
+# PART 9 — RESPONSIVE BEHAVIOR
+
+### Desktop
+Reproduce the full motion experience:
+- Scroll choreography.
+- Pointer interaction.
+- Spatial object movement.
+- Layered visual transitions.
+- Selected pinned sections.
+- Advanced hover behavior.
+
+### Tablet
+- Reduce the number of simultaneous moving elements.
+- Preserve the main transition sequences.
+- Reduce pointer sensitivity.
+- Adjust the composition to the available viewport.
+
+### Mobile
+Create a separate motion configuration.
+
+- Remove desktop-only cursor effects.
+- Reduce complex 3D elements.
+- Use touch-compatible interactions.
+- Keep the visual sequence coherent.
+- Preserve the entire evaluation workflow.
+- Avoid scroll trapping.
+- Avoid excessive pinned sections.
+- Prevent horizontal overflow.
+
+The mobile design must not be a broken or compressed version of the desktop experience.
+
+---
+
+# PART 10 — PERFORMANCE AND ACCESSIBILITY
+
+- Use lazy loading for heavy assets.
+- Avoid unnecessary 3D rendering.
+- Limit device pixel ratio.
+- Pause animations when sections are not visible.
+- Clean up all event listeners and animation instances.
+- Prevent unnecessary component re-renders.
+- Avoid layout shifts.
+- Preserve semantic HTML.
+- Preserve keyboard accessibility.
+- Maintain visible focus states.
+- Respect `prefers-reduced-motion`.
+
+When reduced motion is enabled:
+- Disable continuous movement.
+- Remove unnecessary parallax.
+- Replace complex scroll animations with simpler transitions.
+- Preserve every functional interaction.
+
+---
+
+# PART 11 — STRICT VISUAL AND MOTION RULES
+
+The following outcomes are NOT acceptable:
+
+1. A normal website with only fade-in animations.
+2. Cards that simply float up and down.
+3. A generic dashboard with random parallax.
+4. A static hero with decorative 3D shapes.
+5. Scroll-triggered animations that do not respond continuously to scroll progress.
+6. Animations that only play once and break when scrolling backward.
+7. Random movement without visual choreography.
+8. A 3D environment that has no relationship with SEEK's content.
+9. A portfolio-style website that replaces SEEK's evaluation system.
+10. A redesigned system that breaks existing forms or calculations.
+
+The motion should feel like a complete experience, not a collection of effects.
+
+---
+
+# PART 12 — VISUAL QUALITY CONTROL
+
+After implementation, compare SEEK against the reference at the following checkpoints:
+
+### Checkpoint A — First viewport
+Compare:
+- Initial visual hierarchy.
+- Entrance timing.
+- Text reveal.
+- Composition movement.
+- Overall first impression.
+
+### Checkpoint B — Early scrolling
+Compare:
+- Scroll responsiveness.
+- Object displacement.
+- Image movement.
+- Parallax depth.
+- Transition continuity.
+
+### Checkpoint C — Middle of the page
+Compare:
+- Animation choreography.
+- Content sequencing.
+- Object overlap.
+- Visual pacing.
+- Spatial composition.
+
+### Checkpoint D — Hover interactions
+Compare:
+- Pointer response.
+- Hover timing.
+- Movement amplitude.
+- Transition smoothness.
+- Return behavior.
+
+### Checkpoint E — Final sections
+Compare:
+- Section transitions.
+- Final visual composition.
+- Footer entrance.
+- End-of-page behavior.
+
+Repeat the refinement process until the motion language is consistently close to the reference.
+
+Do not claim that the motion has been replicated merely because the animations compile successfully.
+
+A working build is not the same as a visually accurate build.
+
+---
+
+# PART 13 — IMPLEMENTATION WORKFLOW
+
+Follow this sequence.
+
+**Phase 1: Reference study**
+- Open and explore 6G Studio.
+- Inspect the opening sequence.
+- Inspect all major scroll interactions.
+- Inspect hover behavior.
+- Document motion observations.
+
+**Phase 2: SEEK system audit**
+- Inspect all existing SEEK pages.
+- Map all existing components.
+- Identify existing functionality.
+- Identify potential animation conflicts.
+
+**Phase 3: Motion foundation**
+- Set up the motion architecture.
+- Define consistent timing and easing.
+- Configure scroll synchronization.
+- Establish responsive behavior.
+
+**Phase 4: Main motion recreation**
+- Implement the hero entrance.
+- Implement kinetic typography.
+- Implement spatial object movement.
+- Implement scroll-driven choreography.
+- Implement section transitions.
+
+**Phase 5: Interactive refinement**
+- Implement pointer responses.
+- Implement hover transitions.
+- Refine button interactions.
+- Refine modal transitions.
+
+**Phase 6: Quality assurance**
+- Test every SEEK feature.
+- Test scrolling in both directions.
+- Test mobile behavior.
+- Test reduced-motion mode.
+- Test forms and calculations.
+- Test report functionality.
+- Check console errors.
+
+**Phase 7: Visual refinement**
+- Compare the actual experience with the reference.
+- Adjust timing, easing, positioning, and choreography.
+- Remove motion that feels generic or unnecessary.
+- Repeat until the overall motion experience is cohesive.
+
+---
+
+# FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when all of the following are true:
+
+- The opening sequence has a cinematic and choreographed character.
+- Typography uses sophisticated reveal animations.
+- Visual elements move as coordinated compositions.
+- Scrolling controls the visual experience.
+- Major sections transition smoothly.
+- Pointer interactions feel intentional.
+- Hover behavior is polished.
+- Animations reverse correctly when scrolling upward.
+- Desktop and mobile have appropriate motion behavior.
+- The website does not feel like a generic dashboard template.
+- All SEEK functionality remains unchanged.
+- No existing data or evaluation logic is lost.
+
+## THE FINAL DIRECTION
+
+I want the motion experience to be as close as possible to the actual 6G Studio website, not merely a website that has some 3D effects.
+
+Study the reference. Reproduce the observed motion behavior. Translate its visual choreography into SEEK's campaign evaluation journey.
+
+**Reference motion language: 6G Studio.**
+
+**Product identity: SEEK.**
+
+**System functionality: 100% preserved.**
+
+**Priority: Motion fidelity first, functional integrity always.**

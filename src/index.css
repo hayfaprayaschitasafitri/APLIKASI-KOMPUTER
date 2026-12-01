@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #A7C7E7;
+  --light-blue: #D6E7F5;
+  --pale-blue: #EEF5FB;
+  --navy: #142D4E;
+  --navy-blue: #1F4268;
+  --muted-navy: #365C7D;
+  --white: #FFFFFF;
+  --soft-grey: #F3F5F7;
+  --text: #142D4E;
+}
+
+@theme {
+  --font-sans: "Times New Roman", Times, serif;
+  --font-serif: "Times New Roman", Times, serif;
+  --font-mono: "Times New Roman", Times, serif;
+  --color-primary: #A7C7E7;
+  --color-light-blue: #D6E7F5;
+  --color-pale-blue: #EEF5FB;
+  --color-navy: #142D4E;
+  --color-navy-blue: #1F4268;
+  --color-muted-navy: #365C7D;
+  --color-soft-grey: #F3F5F7;
+  --color-ink: #142D4E;
+}
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: "Times New Roman", Times, serif;
+  }
+
+  html {
+    color: var(--text);
+    background-color: var(--white);
+    line-height: 1.625;
+    letter-spacing: 0.006em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    line-height: 1.625;
+    letter-spacing: 0.006em;
+    color: var(--text);
+    background-color: var(--white);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    line-height: 1.32;
+    letter-spacing: 0.004em;
+  }
+
+  p,
+  dd,
+  li {
+    line-height: 1.65;
+  }
+
+  th {
+    letter-spacing: 0.018em;
+    line-height: 1.4;
+  }
+
+  td {
+    line-height: 1.55;
+  }
+
+  label,
+  dt {
+    letter-spacing: 0.012em;
+    line-height: 1.45;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.seek-perspective {
+  perspective: 1200px;
+}
+
+.seek-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.seek-gpu {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seek-gpu {
+    will-change: auto;
+  }
+
+  .seek-no-motion {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #142D4E !important;
+    font-family: "Times New Roman", Times, serif !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.005em !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-container,
+  .print-container * {
+    transform: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+
+  .print-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    background-color: #FFFFFF !important;
+  }
+
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+}
